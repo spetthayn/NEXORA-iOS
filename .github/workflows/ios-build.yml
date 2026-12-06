@@ -1,0 +1,64 @@
+name: iOS Build
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-simulator:
+    name: Build (iOS Simulator)
+    runs-on: macos-14
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: |
+          sudo xcode-select -s /Applications/Xcode.app/Contents/Developer || true
+          xcodebuild -version
+
+      - name: List project
+        run: xcodebuild -project NEXORA.xcodeproj -list
+
+      - name: Build for iOS Simulator
+        run: |
+          set -euo pipefail
+          xcodebuild \
+            -project NEXORA.xcodeproj \
+            -scheme NEXORA \
+            -configuration Release \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGN_IDENTITY=- \
+            build
+
+      - name: Package simulator .app
+        run: |
+          set -euo pipefail
+          APP_PATH=$(find build/DerivedData/Build/Products -name "NEXORA.app" -type d | head -1)
+          echo "Found app: $APP_PATH"
+          mkdir -p artifacts
+          cp -R "$APP_PATH" artifacts/NEXORA-simulator.app
+          cd artifacts && zip -r NEXORA-1.1.0-simulator.app.zip NEXORA-simulator.app
+
+      - name: Upload simulator build
+        uses: actions/upload-artifact@v4
+        with:
+          name: NEXORA-1.1.0-simulator-app
+          path: artifacts/NEXORA-1.1.0-simulator.app.zip
+          if-no-files-found: error
+          retention-days: 14
+
+  build-ipa:
+    name: Build IPA (signed, optional)
+    runs-on: macos-14
+    if: ${{ secrets.BUILD_CERTIFICATE_BASE64 != '' && secrets.PROVISIONING_PROFILE_BASE64 != '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Note
+        run: echo "IPA job requires Apple signing secrets configured in repo Settings > Secrets"
