@@ -52,18 +52,34 @@ jobs:
           if-no-files-found: error
           retention-days: 14
 
-  # Signed IPA only when Apple signing secrets are configured.
-  # Required secrets: IOS_CERTIFICATE_BASE64, IOS_CERTIFICATE_PASSWORD,
+  # Signed IPA: runs only on manual dispatch.
+  # Requires repo secrets: IOS_CERTIFICATE_BASE64, IOS_CERTIFICATE_PASSWORD,
   # IOS_PROVISIONING_PROFILE_BASE64, IOS_TEAM_ID, IOS_BUNDLE_ID
   # Optional var: IOS_EXPORT_METHOD (development|ad-hoc|app-store-connect|enterprise)
   ipa:
     name: Signed IPA (optional)
     runs-on: macos-15
-    if: ${{ github.event_name == 'workflow_dispatch' && secrets.IOS_CERTIFICATE_BASE64 != '' && secrets.IOS_PROVISIONING_PROFILE_BASE64 != '' }}
+    if: github.event_name == 'workflow_dispatch'
     steps:
       - uses: actions/checkout@v4
 
+      - name: Check signing secrets
+        id: secrets
+        env:
+          CERTIFICATE: ${{ secrets.IOS_CERTIFICATE_BASE64 }}
+          PROFILE: ${{ secrets.IOS_PROVISIONING_PROFILE_BASE64 }}
+          TEAM_ID: ${{ secrets.IOS_TEAM_ID }}
+          BUNDLE_ID: ${{ secrets.IOS_BUNDLE_ID }}
+        run: |
+          if [ -z "$CERTIFICATE" ] || [ -z "$PROFILE" ] || [ -z "$TEAM_ID" ] || [ -z "$BUNDLE_ID" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "Signing secrets not configured — skipping IPA job."
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Install certificate and profile
+        if: steps.secrets.outputs.skip == 'false'
         env:
           CERTIFICATE_BASE64: ${{ secrets.IOS_CERTIFICATE_BASE64 }}
           CERTIFICATE_PASSWORD: ${{ secrets.IOS_CERTIFICATE_PASSWORD }}
@@ -86,6 +102,7 @@ jobs:
           echo "PROFILE_UUID=$PROFILE_UUID" >> "$GITHUB_ENV"
 
       - name: Archive and export IPA
+        if: steps.secrets.outputs.skip == 'false'
         env:
           TEAM_ID: ${{ secrets.IOS_TEAM_ID }}
           BUNDLE_ID: ${{ secrets.IOS_BUNDLE_ID }}
@@ -123,6 +140,7 @@ jobs:
           ls -la "$RUNNER_TEMP/ipa"
 
       - name: Upload IPA
+        if: steps.secrets.outputs.skip == 'false'
         uses: actions/upload-artifact@v4
         with:
           name: NEXORA-1.1.0-ipa
