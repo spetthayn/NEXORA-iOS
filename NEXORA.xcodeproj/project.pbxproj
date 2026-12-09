@@ -1,0 +1,315 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B10000000000000000000001 /* NEXORAApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000011 /* NEXORAApp.swift */; };
+		B10000000000000000000002 /* BrowserTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000012 /* BrowserTab.swift */; };
+		B10000000000000000000003 /* BrowserModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000013 /* BrowserModel.swift */; };
+		B10000000000000000000004 /* WebViewContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000014 /* WebViewContainer.swift */; };
+		B10000000000000000000005 /* BrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000015 /* BrowserView.swift */; };
+		B10000000000000000000006 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000016 /* HomeView.swift */; };
+		B10000000000000000000007 /* TabsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000017 /* TabsView.swift */; };
+		B10000000000000000000008 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000018 /* SettingsView.swift */; };
+		B10000000000000000000009 /* MenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000031 /* MenuView.swift */; };
+		B10000000000000000000010 /* NEXORAColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000032 /* NEXORAColors.swift */; };
+		B10000000000000000000011 /* NEXORATypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000033 /* NEXORATypography.swift */; };
+		B10000000000000000000012 /* NEXORAMetrics.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000034 /* NEXORAMetrics.swift */; };
+		B10000000000000000000013 /* GlassStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000035 /* GlassStyle.swift */; };
+		B10000000000000000000014 /* GlassComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000036 /* GlassComponents.swift */; };
+		B10000000000000000000050 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000051 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A10000000000000000000007 /* NEXORA.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NEXORA.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000011 /* NEXORAApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NEXORAApp.swift; sourceTree = "<group>"; };
+		A10000000000000000000012 /* BrowserTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowserTab.swift; sourceTree = "<group>"; };
+		A10000000000000000000013 /* BrowserModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowserModel.swift; sourceTree = "<group>"; };
+		A10000000000000000000014 /* WebViewContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebViewContainer.swift; sourceTree = "<group>"; };
+		A10000000000000000000015 /* BrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowserView.swift; sourceTree = "<group>"; };
+		A10000000000000000000016 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		A10000000000000000000017 /* TabsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabsView.swift; sourceTree = "<group>"; };
+		A10000000000000000000018 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A10000000000000000000031 /* MenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuView.swift; sourceTree = "<group>"; };
+		A10000000000000000000032 /* NEXORAColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NEXORAColors.swift; sourceTree = "<group>"; };
+		A10000000000000000000033 /* NEXORATypography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NEXORATypography.swift; sourceTree = "<group>"; };
+		A10000000000000000000034 /* NEXORAMetrics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NEXORAMetrics.swift; sourceTree = "<group>"; };
+		A10000000000000000000035 /* GlassStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassStyle.swift; sourceTree = "<group>"; };
+		A10000000000000000000036 /* GlassComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassComponents.swift; sourceTree = "<group>"; };
+		A10000000000000000000051 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A10000000000000000000052 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A10000000000000000000005 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A10000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000010 /* NEXORA */,
+				A10000000000000000000006 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A10000000000000000000006 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000007 /* NEXORA.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000010 /* NEXORA */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000011 /* NEXORAApp.swift */,
+				A10000000000000000000012 /* BrowserTab.swift */,
+				A10000000000000000000013 /* BrowserModel.swift */,
+				A10000000000000000000014 /* WebViewContainer.swift */,
+				A10000000000000000000015 /* BrowserView.swift */,
+				A10000000000000000000016 /* HomeView.swift */,
+				A10000000000000000000017 /* TabsView.swift */,
+				A10000000000000000000018 /* SettingsView.swift */,
+				A10000000000000000000031 /* MenuView.swift */,
+				A10000000000000000000030 /* DesignSystem */,
+				A10000000000000000000051 /* Assets.xcassets */,
+				A10000000000000000000052 /* Info.plist */,
+			);
+			path = NEXORA;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000030 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000032 /* NEXORAColors.swift */,
+				A10000000000000000000033 /* NEXORATypography.swift */,
+				A10000000000000000000034 /* NEXORAMetrics.swift */,
+				A10000000000000000000035 /* GlassStyle.swift */,
+				A10000000000000000000036 /* GlassComponents.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A10000000000000000000004 /* NEXORA */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000040 /* Build configuration list for PBXNativeTarget "NEXORA" */;
+			buildPhases = (
+				A10000000000000000000003 /* Sources */,
+				A10000000000000000000005 /* Frameworks */,
+				A10000000000000000000008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NEXORA;
+			productName = NEXORA;
+			productReference = A10000000000000000000007 /* NEXORA.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A10000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A10000000000000000000004 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = A10000000000000000000020 /* Build configuration list for PBXProject "NEXORA" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A10000000000000000000002;
+			productRefGroup = A10000000000000000000006 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A10000000000000000000004 /* NEXORA */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A10000000000000000000008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000000000000000000050 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A10000000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000000000000000000001 /* NEXORAApp.swift in Sources */,
+				B10000000000000000000002 /* BrowserTab.swift in Sources */,
+				B10000000000000000000003 /* BrowserModel.swift in Sources */,
+				B10000000000000000000004 /* WebViewContainer.swift in Sources */,
+				B10000000000000000000005 /* BrowserView.swift in Sources */,
+				B10000000000000000000006 /* HomeView.swift in Sources */,
+				B10000000000000000000007 /* TabsView.swift in Sources */,
+				B10000000000000000000008 /* SettingsView.swift in Sources */,
+				B10000000000000000000009 /* MenuView.swift in Sources */,
+				B10000000000000000000010 /* NEXORAColors.swift in Sources */,
+				B10000000000000000000011 /* NEXORATypography.swift in Sources */,
+				B10000000000000000000012 /* NEXORAMetrics.swift in Sources */,
+				B10000000000000000000013 /* GlassStyle.swift in Sources */,
+				B10000000000000000000014 /* GlassComponents.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A10000000000000000000021 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A10000000000000000000022 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A10000000000000000000041 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NEXORA/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NEXORA;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.nexora;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A10000000000000000000042 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NEXORA/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NEXORA;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.nexora;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A10000000000000000000020 /* Build configuration list for PBXProject "NEXORA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000021 /* Debug */,
+				A10000000000000000000022 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000000000000000000040 /* Build configuration list for PBXNativeTarget "NEXORA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000041 /* Debug */,
+				A10000000000000000000042 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A10000000000000000000001 /* Project object */;
+}
